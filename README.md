@@ -1,3 +1,5 @@
+![Berlioz — Multi-Layer Memory OS for AI Partners](docs/assets/berlioz_banner.png)
+
 # Berlioz — 多層記憶OSテンプレート（Core v0.1）
 
 **Berlioz（ベルリオーズ）** は、AIパートナーに「何ヶ月続けても重くならず、人間らしい温度感と連想力が宿る記憶構造」を与えるための、**純 Markdown 製・多層記憶OSテンプレート**です。
