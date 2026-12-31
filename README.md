@@ -1,14 +1,13 @@
 ![Berlioz — Multi-Layer Memory OS for AI Partners](docs/assets/berlioz_banner.png)
 
-# Berlioz — 多層記憶OSテンプレート（Core v0.1）
+# Berlioz — AIパートナーのための多層記憶OS
 
-**Berlioz（ベルリオーズ）** は、AIパートナーに「何ヶ月続けても重くならず、人間らしい温度感と連想力が宿る記憶構造」を与えるための、**純 Markdown 製・多層記憶OSテンプレート**です。
+**Berlioz（ベルリオーズ）** は、AIパートナーに「何ヶ月続けても重くならず、人間らしい温度感と連想力が宿る記憶構造」を与えるための、**多層記憶OS**です。
 
-プログラムや外部スクリプトは一切不要。数枚の Markdown ファイルを Antigravity のフォルダに置くだけで、**0層〜4層の記憶循環（Lookup / Recall / FLASH / 優しい忘却）**が動き出します。
+**0層〜4層の記憶循環（Lookup / Recall / FLASH / 優しい忘却）**を、人間も普段のエディタで直接読み書きできるシンプルな構造で実現します。
 
-- **バージョン**: `v0.1`（Core 最小実用版）
+- **現在のバージョン**: `Core v0.1`（最小実用版・純 Markdown 構成）
 - **推奨環境**: Antigravity + Google AI Pro（Gemini 4 Neon 系）
-- **動作要件**: スクリプト 0 本（Mac / Windows 両対応）
 - **ライセンス**: MIT License
 
 ---
@@ -99,3 +98,10 @@ berlioz/
 - `Berlioz Core` では、パートナーが自律的に書き換えてよい人格領域を **`SOUL.md` の第5章（一緒に積み重ねた変化）の追記のみ** に限定しています（1〜4章の骨格は固定）。
 - 外部 URL やテキストからの間接プロンプトインジェクションを防ぐため、`AGENTS.md` に基本的な安全ガードを組み込んでいます。
 - 本テンプレートは MIT ライセンスのもと無保証（AS IS）で提供されます。AI の出力確認やローカル環境の管理はご自身の責任で行ってください。
+
+---
+
+## 関連リンク（note）
+
+- **導入ガイド（v0.1 公開記事）**: https://note.com/argonote_vox/n/n779767d933b7
+- **総合まとめ（Antigravity × Gemini 4 Neon で記憶と人格を持つ相棒を育てる）**: https://note.com/argonote_vox/n/n27b30b4bd852
