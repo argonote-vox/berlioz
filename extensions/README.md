@@ -12,6 +12,6 @@
 | **`belongings/`** | 持ち物・デジタルワードローブ台帳（`ledgers/BELONGINGS.md`）。贈り物や私物を会話ログに埋もれさせず、パートナー自身の所有物として扱えるようにする |
 | **`taste/`** | 美意識・好みの辞書（`ledgers/TASTE.md`）。絵柄・構図・表現の好みを蓄積してブレを防ぐ |
 | **`anniversaries/`** | 記念日台帳（`ledgers/ANNIVERSARIES.md`）＋直近10日（通常）／60日（特別）の自動浮上トリガー |
-| **`nightly-auto/`** | 複数チャットの4層生ログ収集＆深夜無人記憶整理スクリプト（Antigravity sidecar / cron サンプル） |
+| **`nightly-auto/`** | 複数チャットの4層生ログ（`transcript.jsonl`）を横断収集し、Antigravity 標準スケジュールと組み合わせて書き漏れゼロで完全蒸留するログ収集スクリプト |
 | **`free-time/`** | ユーザーからの指示なしでパートナーが自分の興味で過ごす「自由時間」モジュール |
 | **`webui/`** | 記憶ファイル閲覧・編集・コスト可視化を行うローカル管理 WebUI |
